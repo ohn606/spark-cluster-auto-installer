@@ -1,0 +1,86 @@
+# ============================================================
+# .gitignore - Spark Cluster Installer
+# ============================================================
+
+# --- OS temporary files ---
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+*.env
+
+# --- Shell / script artifacts ---
+*.log
+*.out
+*.err
+*.pid
+*.tmp
+*.temp
+
+# --- Spark download & install ---
+*.tgz
+*.tar.gz
+*.zip
+spark-*/
+/opt/spark*
+
+# --- Spark runtime data ---
+metastore_db/
+derby.log
+spark-warehouse/
+spark-events/
+events/
+
+# --- Compiled / generated files ---
+*.class
+*.jar
+target/
+*.iml
+
+# --- Certificates & secrets ---
+*.pem
+*.key
+*.cert
+*.p12
+*.jks
+*.secret
+*.token
+.ssh/
+
+# --- Logs ---
+logs/
+/logs/
+*.log
+*.gz
+
+# --- Notifications ---
+notifications/
+
+# --- System files ---
+*.localized
+*.lnk
